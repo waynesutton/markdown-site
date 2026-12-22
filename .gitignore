@@ -47,3 +47,8 @@ prds/metadataforsubs.md
 prds/addchattoapp.md
 prds/agent-ready-improvements.md
 prds/agent-ready-widget-url-feedback.md
+
+# skills.sh (npx skills) installs stay local
+skills-lock.json
+.skill-lock.json
+.agents/skills/
